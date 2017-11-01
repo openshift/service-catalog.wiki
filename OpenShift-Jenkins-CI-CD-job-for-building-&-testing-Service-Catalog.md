@@ -39,4 +39,6 @@ The structure of the job yaml is pretty straight forward.  Each task builds upon
         NO_DOCKER=1 make -C cmd/service-catalog/go/src/github.com/kubernetes-incubator/service-catalog test-unit
 
 
-Future enhancements should include running integration tests and formatting the output of the go unit tests and e2e in junit format to facilitate Jenkins reporting. 
+Future enhancements should include running integration tests and formatting the output of the go unit tests and e2e in junit format to facilitate Jenkins reporting.
+
+Steve Kuznetsov was instrumental in getting the initial job setup and working.  He can assist with configuring the job for debugging which keeps CI/CD machine for this job in it's last run state enabling you to SSH in and review logs and execute commands in the real environment where the job runs.
