@@ -120,9 +120,9 @@ Create a new branch based off the rebased origin-patches branch:
 
 `$ git checkout -b $TAG+origin` # if this branch already exists, delete and repeat
 
-Squash all origin patches into one commit (search for earliest origin tooling commit, "origin build: add origin tooling") and record the SHA from the PREVIOUS commit.
+Squash all origin patches into one commit. The command below should produce a commit list with the earliest origin tooling commit, "origin build: add origin tooling":
 
-`$ git rebase -i <SHA before origin tooling as recorded above>`
+`$ git rebase -i $TAG`
 
 Toggle all the origin commits to be squashed.
 
