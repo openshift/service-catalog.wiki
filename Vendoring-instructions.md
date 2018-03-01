@@ -144,7 +144,7 @@ $ git fetch sc
 $ git subtree pull --prefix cmd/service-catalog/go/src/github.com/kubernetes-incubator/service-catalog https://github.com/openshift/service-catalog $TAG+origin --squash -m "Merge version $TAG of Service Catalog from https://github.com/openshift/service-catalog:$TAG+origin"
 ```
 
-At this point the origin repository has an updated cmd/service-catalog directory with the code from $TAG.
+At this point the origin repository has an updated cmd/service-catalog directory with the code from $TAG. A `git log` should reveal only one reverted (shown as REVERT) commit, otherwise something has gone wrong. (Somehow there are now two, but I don't understand why.)
 
 ***
 
