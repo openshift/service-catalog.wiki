@@ -33,12 +33,17 @@ Expect an interactive merge for any conflicts.  Answer n to the changes around `
 Stage this hunk [y,n,q,a,d,/,j,J,g,e,?]? n
 
 [v0.1.27-rebase 14d889e5a] Merge upstream tag v0.1.27
-** All done! **
+
+** Upstream merge complete! **
+View the above incoming commits to verify all is well
+(mirrors the commit listing the PR will show)
+
 Now make a pull request, after it's LGTMed make the tag:
-  git checkout master
-  git pull
-  git tag <origin version>-v0.1.27
-  git push origin <origin version>-v0.1.27
+$ git checkout master
+$ git pull
+$ git tag <origin version>-v0.1.27
+$ git push origin <origin version>-v0.1.27
+
 ```
 At this point build the openshift/service-catalog image:
 ```
