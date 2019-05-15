@@ -6,4 +6,4 @@
 
 [Vendoring instructions (for origin versions 3.9 and before)](Vendoring-instructions-(for-origin-versions-3.9-and-before))
 
-[OpenShift Jenkins CI CD job for building & testing Service Catalog prior to 3.11](outdated-prior-to-4.0-OpenShift-Jenkins-CI-CD-job-for-building-&-testing-Service-Catalog)
+[OpenShift Jenkins CI CD job for building & testing Service Catalog prior to 4.0](outdated-prior-to-4.0-OpenShift-Jenkins-CI-CD-job-for-building-&-testing-Service-Catalog)
